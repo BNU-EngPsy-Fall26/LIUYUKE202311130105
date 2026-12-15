@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dca34a"><title>注意小屋 · 工程心理学复习助教</title>
+  <link rel="stylesheet" href="room.css">
+</head>
+<body>
+<a class="skip" href="#q">跳到提问框</a>
+<div class="room">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="注意小屋首页"><span class="brand-book" aria-hidden="true">▥</span><span><strong>注意小屋</strong><small>ATTENTION COTTAGE</small></span></a>
+    <nav aria-label="小屋导航"><span class="nav-current">学习小屋</span><button type="button" data-open="library">课程图鉴</button><button type="button" data-open="about">关于助教</button></nav>
+    <span class="semester">工程心理学 · 复习时光</span>
+  </header>
+
+  <div class="room-intro"><span class="little-star" aria-hidden="true">✦</span><p>把难懂的概念，慢慢变成自己的知识。</p><span class="intro-tag">今天也学一点</span></div>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="助教与课程">
+      <section class="companion panel">
+        <div class="window-scene" aria-hidden="true">
+          <div class="window-frame"><span class="sun"></span><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><span class="hills"></span></div>
+          <img class="raven" src="nightcrow-idle.png" alt="" aria-hidden="true">
+          <div class="scene-books"><i></i><i></i><i></i></div><div class="scene-plant"><i></i><b></b></div><div class="sill"></div>
+        </div>
+        <div class="companion-copy"><span class="eyebrow">YOUR STUDY COMPANION</span><h2>嗨，我是小预。</h2><p>陪你把概念理清楚，<br>也把知识用起来。</p><span class="npc-label">课程复习助教</span></div>
+      </section>
+
+      <section class="shelf panel"><div class="section-label"><h2>课程书架</h2><span>W01—W09</span></div><p class="shelf-hint">选一周，翻开知识卡。</p><div id="chapters" class="chapters"></div><button class="shelf-more" type="button" data-open="library">查看全部知识卡 <span aria-hidden="true">▤</span></button><p class="missing">W10 · 等待补充课件</p></section>
+      <p class="sidebar-note">一点理解，一次练习。<br>按照自己的节奏来。</p>
+    </aside>
+
+    <section class="chat-panel panel" aria-label="学习对话">
+      <header class="chat-header"><div><span class="chat-mark" aria-hidden="true">✦</span><span><h1>和小预聊一聊</h1><small id="status" role="status">准备好了，随时提问</small></span></div><button type="button" id="reset" class="reset-button"><span aria-hidden="true">↻</span> 新对话</button></header>
+      <div class="mode-bar" role="group" aria-label="选择学习任务"><span>这次想</span><button type="button" class="mode active" data-mode="explain" aria-pressed="true">解释概念</button><button type="button" class="mode" data-mode="check" aria-pressed="false">检查理解</button><button type="button" class="mode" data-mode="apply" aria-pressed="false">分析场景</button></div>
+      <div class="conversation" id="conversation">
+        <div class="welcome" id="welcome"><img class="welcome-symbol" src="nightcrow-idle.png" alt="" aria-hidden="true"><span class="eyebrow">A LITTLE QUESTION, A NEW DISCOVERY</span><h2>今天，想点亮哪个知识？</h2><p>问一个概念，讲讲你的理解，<br>或者带来一个生活里的设计。</p><div class="starter-questions"><button type="button" data-question="工作记忆和短时记忆有什么区别？"><span class="question-icon" aria-hidden="true">▣</span><span>工作记忆是什么？<small>从一个基础概念开始</small></span><span aria-hidden="true">＋</span></button><button type="button" data-question="我觉得只要一直盯着屏幕，就一定能注意到所有变化。这个理解对吗？"><span class="question-icon orange" aria-hidden="true">?</span><span>帮我看看理解对不对<small>找到容易混淆的地方</small></span><span aria-hidden="true">＋</span></button><button type="button" data-question="请用课件里的原理，分析为什么网页按钮点击后需要显示等待状态。"><span class="question-icon blue" aria-hidden="true">▦</span><span>把知识用在设计里<small>从生活中的界面出发</small></span><span aria-hidden="true">＋</span></button></div><div class="welcome-footer"><span aria-hidden="true">✦</span> 不急着记住所有答案，先从一个问题开始。</div></div>
+        <div id="log" role="log" aria-label="对话记录" aria-live="polite" aria-relevant="additions text"></div>
+      </div>
+      <form id="f" class="composer"><label class="sr-only" for="q">输入你的工程心理学问题</label><div class="input-row"><textarea id="q" rows="2" maxlength="7800" placeholder="把你的问题，放在这里……"></textarea><button id="send" type="submit">发送 <span aria-hidden="true">✦</span></button></div><div class="composer-foot"><span>Enter 发送 · Shift + Enter 换行</span><span id="quota">回答会附上课件出处</span></div></form>
+    </section>
+  </main>
+  <footer class="privacy"><span aria-hidden="true">▣</span><p>当前资料覆盖 W01—W09，W10 待补。AI 回答可能出错，请对照课件核实。<br>对话会记录在课程服务器上用于作业评估，请勿输入姓名、学号等个人信息。</p><span class="footer-brand">MADE FOR CURIOUS MINDS</span></footer>
+</div>
+
+<dialog id="library" aria-labelledby="library-title"><div class="dialog-heading"><div><span class="eyebrow">COURSE FIELD GUIDE</span><h2 id="library-title">课程图鉴</h2></div><button type="button" class="dialog-close" aria-label="关闭课程图鉴">×</button></div><p class="dialog-intro">按周查看概念与课件出处。知识内容为整理草稿，仍需对照课件核实。</p><div id="library-cards"></div></dialog>
+<dialog id="about" aria-labelledby="about-title"><div class="dialog-heading"><div><span class="eyebrow">MEET YOUR COMPANION</span><h2 id="about-title">关于小预</h2></div><button type="button" class="dialog-close" aria-label="关闭关于助教">×</button></div><div id="about-content"></div></dialog>
+
+<script src="config.js"></script><script src="design.js"></script><script src="course-cards.js"></script><script src="agent.js"></script><script src="chat.js"></script><script src="reply-format.js"></script><script src="room.js"></script>
+</body></html>

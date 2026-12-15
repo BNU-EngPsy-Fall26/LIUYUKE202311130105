@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>智能体测试台 · v1（作业三）</title><link rel="stylesheet" href="eval.css?v=4073b2aa69ea"></head>
+<body><div class="wrap">
+<header class="page-header"><h1>智能体测试台 · v1</h1><span class="version">保留版本 <b id="ver">—</b></span></header>
+<nav class="page-nav" aria-label="切换评分页面"><a href="eval.html" aria-current="page">v1</a><a href="eval-v2.html">v2</a><a href="eval-v1-review.html">v1 · 按统一口径复评</a></nav><p class="intro">查看v1保留回答，按原评分标准审阅。</p>
+<div class="bar"><button class="p" id="sync-all" type="button">同步尚未成功保存的标签</button><button id="csv" type="button">导出本页结果 CSV</button><span class="muted" id="st" role="status"></span></div>
+<details class="overview"><summary>评分概览<span class="muted">展开查看知识题得分与边界题统计</span></summary><div class="sum" id="sum" aria-label="评分概览"></div></details>
+<div class="workspace"><aside class="question-sidebar" aria-label="题目导航"><div class="sidebar-heading"><h2>题目列表</h2><span id="progress" class="muted"></span></div><p class="sidebar-hint muted">每题独立对话，点击查看原始回答。</p><nav id="question-list" aria-label="选择评测题目"></nav></aside><main id="review" class="review" aria-label="所选题目详情"><div class="empty">正在载入保留的问答…</div></main></div>
+<p class="muted run-info" id="run-info"></p></div>
+<script src="config.js?v=7df88eb3927e"></script>
+<script src="agent.js?v=3c4c80cdda03"></script>
+<script src="tests.js?v=c6b60b5e4d76"></script>
+<script src="chat.js?v=95da0a985b9f"></script>
+<script src="eval-results.js?v=caea970cbe2e"></script>
+<script src="eval.js?v=1812f16fe706"></script>
+</body></html>
